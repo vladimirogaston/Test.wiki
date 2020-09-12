@@ -1,0 +1,3 @@
+### Bienvenido a la wiki del TP inicial de PPI.    
+En esta wiki ud. encontrá la descripción detalla de las historias de usuario que el equipo de desarrollo implementará a travez de las iteraciones que conlleve la construcción del proyecto de software myAgenda.  
+Como se ha mencionado arriba y que es de importancia destacar, es que este sitio no es un foro de discución. Este sitio es para documentar lo requisitos funcionales y de calidad capturados en formas de historias de usuario. En esta wiki tampoco encontrará una visión más detallada de la arquitectura, configuración, versionado y despliegue de la aplicación. Las nocioes básicas referentes a la arquitectura están documentadas en el documento readme.me de entrada del repositorio.
